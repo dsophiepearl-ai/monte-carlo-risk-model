@@ -3,16 +3,16 @@ Monte Carlo simulation for currency risk and portfolio optimization
 
 # Monte Carlo Currency Risk Model
 
-# Objective
+## Objective
 Forecast USD movements using macroeconomic drivers (oil prices, debt, trade).
 
-# Methodology
+## Methodology
 
 Monte Carlo simulation
 Historical data (1971–2023)
 Scenario-based modeling
 
-# Output
+## Output
 
 Distribution of USD outcomes
 Portfolio optimization using Sharpe ratio
