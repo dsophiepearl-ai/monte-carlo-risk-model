@@ -14,8 +14,8 @@ Scenario-based modeling
 
 ## Output
 
-Distribution of USD outcomes
-Portfolio optimization using Sharpe ratio
+- Distribution of USD outcomes
+- Portfolio optimization using Sharpe ratio
 
 ## Possible Sources of Data Include: 
 
