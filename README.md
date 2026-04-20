@@ -1,8 +1,21 @@
 # monte-carlo-risk-model
 Monte Carlo simulation for currency risk and portfolio optimization
 
-# Group Project Outline
-## Our project aims to create a predictive analysis tool that estimates the future value of the US dollar based on certain inputs. We will look to estimate the US dollar based on inputs such as oil prices, government debt, net exports, and R&D. In order to achieve this, the data we choose should reflect the correlation between the identified inputs and exchange rate trends in the past. 
+#Monte Carlo Currency Risk Model
+
+#Objective
+Forecast USD movements using macroeconomic drivers (oil prices, debt, trade).
+
+#Methodology
+
+Monte Carlo simulation
+Historical data (1971–2023)
+Scenario-based modeling
+
+#Output
+
+Distribution of USD outcomes
+Portfolio optimization using Sharpe ratio
 
 ## Possible Sources of Data Include: 
 
